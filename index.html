@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fork Circle — BUILD. CONNECT. COLLABORATE.</title>
+  <meta
+    name="description"
+    content="An independent technology community connecting developers, students, hackathon organizers, startups, colleges, and industry sponsors."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/motion.css" />
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body>
+  <!-- Subtle Atmospheric Canvas (Trio Eclipses inspired, zero cyber-grid slop) -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-grain"></div>
+    <div class="ambient-eclipse"></div>
+  </div>
+
+  <!-- Hairline Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Minimalist Cursor (Trio Eclipses) -->
+  <div class="fc-cursor" id="fc-cursor" data-ready="false" data-hover="false" data-has-label="false" aria-hidden="true">
+    <span class="fc-cursor__dot"></span>
+    <span class="fc-cursor__ring">
+      <span class="fc-cursor__label" id="fc-cursor-label"></span>
+    </span>
+  </div>
+
+  <!-- Fundación Rosalía Inspired Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          class="menu-trigger"
+          id="menu-trigger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          data-cursor-label="MENU"
+        >
+          <span>[</span><span id="menu-trigger-text">MENU</span><span>]</span>
+        </button>
+        <span class="route-stamp" id="route-telemetry-text">00 · INDEX</span>
+      </div>
+
+      <a href="/" data-route="/" class="brand-mark" data-cursor-label="HOME">
+        <span class="brand-mark__serif">Fork Circle</span>
+        <span class="brand-mark__sub">COLLECTIVE</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="/" data-route="/" class="nav-link" data-cursor-label="INDEX">Home</a>
+        <a href="/about" data-route="/about" class="nav-link" data-cursor-label="STORY">About</a>
+        <a href="/collaboration-details" data-route="/collaboration-details" class="nav-link" data-cursor-label="TRACKS">Tracks</a>
+        <a href="/communities" data-route="/communities" class="nav-link" data-cursor-label="GUILDS">Communities</a>
+        <a href="/connect" data-route="/connect" class="nav-link" data-cursor-label="DESK">Connect</a>
+        <a href="/collaborate" data-route="/collaborate" class="nav-link nav-link--accent" data-cursor-label="OPEN">Collaborate ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Fullscreen Editorial Drawer -->
+  <aside class="nav-drawer" id="nav-drawer" aria-hidden="true">
+    <div class="drawer-links" id="drawer-links"></div>
+    <div class="drawer-footer">
+      <span>FORK CIRCLE — BUILD. CONNECT. COLLABORATE.</span>
+      <span id="drawer-email">hello@forkcircle.org</span>
+    </div>
+  </aside>
+
+  <!-- Routed Page Outlet -->
+  <main id="app" tabindex="-1"></main>
+
+  <!-- Giant Marquee Footer -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Paper Sheet / Dossier Modal -->
+  <div class="dossier-modal" id="dossier-modal" role="dialog" aria-modal="true" aria-labelledby="dossier-modal-title">
+    <div class="dossier-sheet">
+      <div class="dossier-sheet__top">
+        <span class="stamp-mono" id="dossier-modal-kicker">FIELD NOTE // 01</span>
+        <button type="button" class="sheet-close" id="dossier-modal-close" data-cursor-label="CLOSE">
+          [CLOSE]
+        </button>
+      </div>
+      <h3 class="dossier-sheet__title" id="dossier-modal-title"></h3>
+      <div id="dossier-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="fc-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/scripts/main.js"></script>
+</body>
+</html>

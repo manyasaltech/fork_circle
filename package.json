@@ -1,0 +1,8 @@
+{
+  "name": "fork-circle",
+  "version": "1.0.0",
+  "description": "Fork Circle — BUILD. CONNECT. COLLABORATE. Independent technology community UI and API server.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
